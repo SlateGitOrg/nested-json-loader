@@ -1,0 +1,2 @@
+{"id": 1, "updated_at": "2026-01-01T00:00:00Z", "line_items": [{"id": 11, "price": 10.00, "quantity": 1}, {"id": 12, "price": 5.00, "quantity": 2}], "fulfillments": [{"id": 21, "tracking_numbers": ["TRK-A1"]}, {"id": 22, "tracking_numbers": ["TRK-A2"]}]}
+{"id": 2, "updated_at": "2026-01-01T00:00:00Z", "line_items": [{"id": 13, "price": 7.50, "quantity": 1}], "fulfillments": []}
